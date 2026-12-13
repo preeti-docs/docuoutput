@@ -18,7 +18,7 @@ The DevTools UI can be a little overwhelming... there are so many tabs! But, if 
 >In the DevTools docs, the top-level tabs are called panels.
 
 ### Device Mode
-![Alternate text](/company-docs/docs/chrome/device-mode-turned-in-vi.png )
+
 
 ## Shortcuts
 If you prefer keyboard, press a shortcut in Chrome depending on your operating system:
