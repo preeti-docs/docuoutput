@@ -9,7 +9,7 @@ There are many ways to open DevTools, because different users want quick access 
 See [Open Chrome DevTools](https://developer.chrome.com/docs/devtools/open) for more details and workflows.
 ### Get started
 If you're a more experienced web developer, here are the recommended starting points for learning how DevTools can improve your productivity:
-- [View and change the DOM](/Chrome/view_and_change_the_dom.md)
+- View and change the DOM
 - [Overview](#overview)
 
 ### Discover Dev Tools
